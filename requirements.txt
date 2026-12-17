@@ -47,7 +47,7 @@ namex==0.1.0
 narwhals==2.31.0
 nest-asyncio2==1.7.4
 numpy==2.5.5
-opencv-python==5.1.0.95
+openCV-python-headless==5.1.0.95
 opt_einsum==3.4.0
 optree==0.20.0
 packaging==26.4
