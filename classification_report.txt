@@ -1,0 +1,22 @@
+INDIAN CURRENCY RECOGNITION SYSTEM
+MODEL EVALUATION RESULTS
+
+Overall Accuracy: 98.33%
+
+              precision    recall  f1-score   support
+
+   fifty_new       0.98      0.98      0.98       327
+   fifty_old       0.96      0.97      0.96       245
+five_hundred       0.98      0.99      0.98       435
+ hundred_new       0.97      0.98      0.98       340
+ hundred_old       0.97      1.00      0.99       143
+     ten_new       0.98      0.99      0.98       429
+     ten_old       0.99      0.96      0.97       364
+  twenty_new       0.99      0.99      0.99       359
+  twenty_old       0.99      1.00      1.00       326
+ two_hundred       1.00      0.99      0.99       428
+two_thousand       1.00      0.99      1.00       257
+
+    accuracy                           0.98      3653
+   macro avg       0.98      0.98      0.98      3653
+weighted avg       0.98      0.98      0.98      3653
