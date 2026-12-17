@@ -1,5 +1,31 @@
+
+# Virtual environments
 .venv/
-__pycache__/
-*.log
-.streamlit/secrets.toml
+venv/
+
+# Dataset folders
+Dataset/
 Datasets/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+.streamlit/secrets.toml
