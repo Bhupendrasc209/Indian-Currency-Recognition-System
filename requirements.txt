@@ -66,7 +66,6 @@ pyparsing==3.3.4
 python-dateutil==4.0.0
 python-multipart==0.0.36
 pyttsx3==2.99
-pywin32==312
 pyzmq==27.3.0
 referencing==0.37.0
 requests==2.34.2
